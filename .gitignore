@@ -1,0 +1,28 @@
+# Root level (if you ever add node here)
+node_modules/
+.env
+
+# Frontend
+/frontend/node_modules/
+/frontend/.env
+
+# Backend
+/backend/node_modules/
+/backend/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+build/
